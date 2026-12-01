@@ -35,8 +35,7 @@ public class AppointmentService
     {
         ArgumentNullException.ThrowIfNull(updatedAppointment);
 
-        ClientAppointment? existingAppointment = _appointments
-            .FirstOrDefault(appointment => appointment.Id == updatedAppointment.Id);
+        ClientAppointment? existingAppointment = _appointments.FirstOrDefault(appointment => appointment.Id == updatedAppointment.Id);
         if (existingAppointment == null)
             throw new InvalidOperationException("Запись не найдена.");
 

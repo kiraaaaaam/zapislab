@@ -147,8 +147,7 @@ public partial class MainWindow : Window
 
         try
         {
-            ClientAppointment updatedAppointment = ReadForm(
-                _selectedAppointment.Id, _selectedAppointment.CreatedAt);
+            ClientAppointment updatedAppointment = ReadForm(_selectedAppointment.Id, _selectedAppointment.CreatedAt);
             _appointmentService.UpdateAppointment(updatedAppointment);
             _appointmentService.SaveAppointments();
             RefreshTable();
